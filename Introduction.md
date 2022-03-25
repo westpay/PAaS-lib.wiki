@@ -30,8 +30,6 @@ Some of the solutions you could build with PAaS includes:
 
 You can read more about the limits [here](/westpay/PAaS-lib/wiki/Limitations) 
 
-<br>
-
 ***
 
 ## The process
