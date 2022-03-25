@@ -28,4 +28,4 @@ Some of the solutions you could build with PAaS includes:
 * Create your own restaurant solution with pay@table support
 * Build an app with support for your already existing protocol to be use between the terminal and your software
 
-You can read more about the limits [here](/Limitations) 
+You can read more about the limits [here](/westpay/PAaS-lib/wiki/Limitations) 
