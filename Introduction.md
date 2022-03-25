@@ -41,7 +41,7 @@ To make things manageable on your, and our end, we have set up a a few steps and
 
 ### 1. Development
 
-* **You** build your App according to your pipeline
+* **You** build your App in the IDE and language you prefer according to your own pipeline. 
 * _**Westpay**_ will offer tips and guidance if you are developing your app as part of a Westpay project. If not then you are always welcome to send your questions to our support team over at support.westpay.se
 
 ### 2. Deployment
