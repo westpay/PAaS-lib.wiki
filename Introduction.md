@@ -36,7 +36,7 @@ You can read more about the limits [here](/westpay/PAaS-lib/wiki/Limitations)
 
 ***
 
-## The process - from development to production
+## The process
 To make things manageable on your, and our end, we have set up a a few steps and guidelines that is good to know about
 
 ### 1. Development
