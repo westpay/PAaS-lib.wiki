@@ -29,3 +29,28 @@ Some of the solutions you could build with PAaS includes:
 * Build an app with support for your already existing protocol to be use between the terminal and your software
 
 You can read more about the limits [here](/westpay/PAaS-lib/wiki/Limitations) 
+
+<br>
+<br>
+<br>
+
+***
+
+## The process - from development to production
+To make things manageable on your, and our end, we have set up a a few steps and guidelines that is good to know about
+
+### 1. Development
+
+* **You** build your App according to your pipeline
+* _**Westpay**_ will offer tips and guidance if you are developing your app as part of a Westpay project. If not then you are always welcome to send your questions to our support team over at support.westpay.se
+
+### 2. Deployment
+* **You** compile your application as a .APK file and send this to your contact person at Westpay.
+* _**Westpay**_ validates the APK and reviews the manifest file.
+* _**Westpay**_ will if the content is approved sign the APK for use in production. This is done once per week (Wednesdays) and the delivery to Westpay must be made before 12:00 (GMT+1) each week to make it before the cutoff.
+* _**Westpay**_ will if no other info is communicated, make the package available via Westpay Access no later than 24h after the delivery cutoff time.
+
+### 3. Production
+* **You** are responsible to create and maintain the updates for your terminals via Westpay Access and of triggering the updates locally on the terminal(s).
+* **You** are responsible of supplying Westpay with adequate information like logs upon support requests.
+* _**Westpay**_ is responsible for the parameters used by the Payment Application that is required for card payments.
