@@ -60,6 +60,7 @@ We are running a custom version of Android 6 where some functionality is removed
 |----------------------------|------|------------|-------------------------------|
 | Google play services       |  ✗   |     ✗      | Not supported in OS           |
 | Android Debug Bridge (ADB) |  ✓   |     ✗      | Only supported in Development |
+
 _You will find a full list of removed apps and services further down on this page_
 
 ### Apps & Files
