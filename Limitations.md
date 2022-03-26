@@ -60,7 +60,9 @@ We are running a custom version of Android 6 where some functionality is removed
 |----------------------------|------|------------|-------------------------------|
 | Google play services       |  ✗   |     ✗      | Not supported in OS           |
 | Android Debug Bridge (ADB) |  ✓   |     ✗      | Only supported in Development |
+_You will find a full list of removed apps and services further down on this page_
 
+### Installation restrictions
 All software that will be installed on a payment terminal in production must be digitally signed by Westpay.
 Attempt to install any of below formats without our digital signature can render the terminal to be unusable.
 
