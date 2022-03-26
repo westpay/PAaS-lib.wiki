@@ -1,6 +1,6 @@
 **The hardware is primary a payment device and secondly a Android terminal**
 
-That means that we have had to remove certain functionality from the stock Android experience and in som cases had to restrict access. Our goal is not to limit you but its important to know 
+That means that we have had to remove certain functionality from the stock Android experience and in som cases had to restrict access to certain features. In this section you will find out what you can use and when.
 
 <br>
 <br>
