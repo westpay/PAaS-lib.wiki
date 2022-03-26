@@ -62,7 +62,7 @@ We are running a custom version of Android 6 where some functionality is removed
 | Android Debug Bridge (ADB) |  ✓   |     ✗      | Only supported in Development |
 _You will find a full list of removed apps and services further down on this page_
 
-### Installation restrictions
+### Apps & Files
 All software that will be installed on a payment terminal in production must be digitally signed by Westpay.
 Attempt to install any of below formats without our digital signature can render the terminal to be unusable.
 
@@ -73,6 +73,8 @@ Attempt to install any of below formats without our digital signature can render
 |*.so       | Shared Object files   |
 |*.jar      | Java Archive files    |
 |*.aar      | Android Archive files |
+
+Read [this](https://github.com/westpay/PAaS-lib/wiki/1.-Introduction#3-production) section to understand the app installation routine
 
 ### WiFi
 Below restrictions is implemented in the OS to comply with PCI
