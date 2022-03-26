@@ -71,3 +71,50 @@ Attempt to install any of below formats without our digital signature can render
 |*.so       | Shared Object files   |
 |*.jar      | Java Archive files    |
 |*.aar      | Android Archive files |
+
+### WiFi
+Below restrictions is implemented in the OS to comply with PCI
+* The terminal will only accept WPA / WPA2 protected networks
+
+### Bluetooth
+Below restrictions is implemented in the OS to comply with PCI
+* BLE is disabled for versions below 4.2
+* Auto pair and Justworks is disabled
+
+### Removed apps
+* CABLService
+* Calculator
+* Calendar
+* colorservice
+* ConferenceDialer
+* Contacts
+* DeskClock
+* FMRadio
+* Galaxy4
+* Gallery2
+* HoloSpiralWallpaper
+* Launcher3
+* LiveWallpapers
+* LiveWallpapersPicker
+* Music
+* MxUpdate
+* NoiseField
+* OpenWnn
+* PhaseBeam
+* PhotoTable
+* PicoTts
+* PPPreference
+* PrimaryCardController
+* QDCMMobileApp
+* QTIDiagServices
+* QualcommSettings
+* QuickSearchBox
+* SampleAuthenticatorService
+* SnapdragonCamera
+* StaProxyService
+* Stk
+* SVIService
+* TimeService
+* UserDictionaryProvider
+* WAPPushManager
+* Google play services
